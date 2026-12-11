@@ -37,17 +37,11 @@ Procedimientos relacionados con la administración de discos, volúmenes, partic
 |---|---|---|
 | 01 | [Disco sin conexión por colisión de firmas: DiskPart, uniqueid y online](guides/storage/01-disk-signature-collision-diskpart-uniqueid.md) | Diagnóstico y resolución de conflictos de identificadores de disco mediante DiskPart, modificando el identificador del disco afectado y restableciendo su estado en línea cuando corresponda. |
 
-### Networking — Redes
+### System Administration
 
-Categoría prevista para futuras guías de conectividad, configuración de interfaces, DNS y diagnóstico de redes.
-
-### Services — Servicios
-
-Categoría prevista para futuras guías de configuración, administración y diagnóstico de servicios de Windows.
-
-### Troubleshooting — Diagnóstico
-
-Categoría prevista para futuras guías de análisis de errores, registros de eventos y resolución de problemas del sistema operativo.
+| ID | Guía | Descripción |
+|---|---|---|
+| 01 | [Inventario de infraestructura Windows con PowerShell y CIM](guides/system/01-gguia-tecnica-inventario-infraestructura-windows.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
 
 ---
 
