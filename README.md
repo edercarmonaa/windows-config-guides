@@ -41,7 +41,7 @@ Procedimientos relacionados con la administración de discos, volúmenes, partic
 
 | ID | Guía | Descripción |
 |---|---|---|
-| 01 | [Inventario de infraestructura Windows con PowerShell y CIM](guides/system/01-gguia-tecnica-inventario-infraestructura-windows.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
+| 01 | [Inventario de infraestructura Windows con PowerShell y CIM](guides/system/01-guia-tecnica-inventario-infraestructura-windows.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
 
 ---
 
